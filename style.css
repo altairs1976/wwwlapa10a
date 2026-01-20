@@ -1,0 +1,33 @@
+body {
+    font-family: Arial;
+    background-color: #c7912dbe;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: rgb(22, 224, 164);
+}
+
+h2 {
+    color: #0fcea4;
+}
+
+
+a {
+    color: blue;
+}
+
+a:hover {
+    color: darkred;
+}
+
+
+img {
+    width: 400px;      
+    height: auto;      
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #555;
+}
